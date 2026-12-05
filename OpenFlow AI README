@@ -1,0 +1,38 @@
+# OpenFlow AI – n8n Automation Platform
+
+OpenFlow AI is an open-source project providing reusable AI automation workflows, integrations and templates built with n8n.
+
+## Features
+
+- AI-powered customer support workflows
+- Automated lead management
+- Email processing and notifications
+- AI content generation workflows
+- Webhook and API integrations
+- Reusable automation templates
+
+## Getting Started
+
+1. Install n8n: https://docs.n8n.io/hosting/
+2. Clone this repository.
+3. Import a workflow JSON file into your n8n instance.
+4. Configure your credentials and API connections.
+5. Test the workflow before using it in production.
+
+## Project Structure
+
+- `workflows/` – Reusable n8n workflows
+- `integrations/` – Integration examples
+- `docs/` – Installation and setup guides
+
+## Contributions
+
+Contributions are welcome! Please read CONTRIBUTING.md before submitting a pull request.
+
+## License
+
+This project is licensed under the MIT License.
+
+## Maintainer
+
+OpenFlow AI Community
